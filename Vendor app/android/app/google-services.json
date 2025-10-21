@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650350410811",
+    "project_id": "truehealglobal-7f21d",
+    "storage_bucket": "truehealglobal-7f21d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650350410811:android:295698f2d1f5f07b92b01e",
+        "android_client_info": {
+          "package_name": "com.thg.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7omxfwJf4Le2RKmcAJagaV98JozqwosI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
